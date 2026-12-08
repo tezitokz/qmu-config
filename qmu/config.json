@@ -5447,6 +5447,1275 @@
           "webp": "qmu/profiles/company-2/notifications/toast/sport-new-weekend.webp",
           "png": "qmu/profiles/company-2/notifications/toast/sport-new-weekend.png"
         }
+      ],
+      "popupImages": [
+        {
+          "id": "redesign_casino_1",
+          "label": "Casino 1",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_1.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_2",
+          "label": "Casino 2",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_2.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_3",
+          "label": "Casino 3",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_3.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_3.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_4",
+          "label": "Casino 4",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_4.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_4.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_5",
+          "label": "Casino 5",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_5.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_5.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_6",
+          "label": "Casino 6",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_6.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_6.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_7",
+          "label": "Casino 7",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_7.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_7.webp?alt=media"
+        },
+        {
+          "id": "redesign_casino_8",
+          "label": "Casino 8",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_8.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Redesign_Casino_8.webp?alt=media"
+        },
+        {
+          "id": "birthday_bonus_pop",
+          "label": "Casino 9",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Birthday_bonus_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Birthday_bonus_pop.webp?alt=media"
+        },
+        {
+          "id": "monday_cashback_pop",
+          "label": "Casino 10",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Monday_cashback_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Monday_cashback_pop.webp?alt=media"
+        },
+        {
+          "id": "vip_bonus_pop",
+          "label": "Casino 11",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/VIP_Bonus_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/VIP_Bonus_pop.webp?alt=media"
+        },
+        {
+          "id": "bonus_new_pop",
+          "label": "Casino 12",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/bonus_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/bonus_new_pop.webp?alt=media"
+        },
+        {
+          "id": "classic_new_pop",
+          "label": "Casino 13",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Classic_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Classic_new_pop.webp?alt=media"
+        },
+        {
+          "id": "drops_wins_new_pop",
+          "label": "Casino 14",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Drops_Wins_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Drops_Wins_new_pop.webp?alt=media"
+        },
+        {
+          "id": "pinko_jackpot_new_pop",
+          "label": "Casino 15",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Pinko_Jackpot_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Pinko_Jackpot_new_pop.webp?alt=media"
+        },
+        {
+          "id": "roulettes_new_pop",
+          "label": "Casino 16",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Roulettes_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Roulettes_new_pop.webp?alt=media"
+        },
+        {
+          "id": "slots_new_pop",
+          "label": "Casino 17",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Slots_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Slots_new_pop.webp?alt=media"
+        },
+        {
+          "id": "777-new_pop",
+          "label": "Casino 18",
+          "category": "Casino",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/777-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/777-new_pop.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_1",
+          "label": "Sport 1",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_1.webp?alt=media"
+        },
+        {
+          "id": "sport_2new",
+          "label": "Sport 2",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_2new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_2new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_3",
+          "label": "Sport 3",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_3.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_3.webp?alt=media"
+        },
+        {
+          "id": "sport_4new",
+          "label": "Sport 4",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_4new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_4new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_5",
+          "label": "Sport 5",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_5.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_5.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_6",
+          "label": "Sport 6",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_6.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_6.webp?alt=media"
+        },
+        {
+          "id": "sport_7new",
+          "label": "Sport 7",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_7new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_7new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_8",
+          "label": "Sport 8",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_8.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_8.webp?alt=media"
+        },
+        {
+          "id": "sport_9new",
+          "label": "Sport 9",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_9new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_9new.webp?alt=media"
+        },
+        {
+          "id": "sport_10new",
+          "label": "Sport 10",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_10new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_10new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_11",
+          "label": "Sport 11",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_11.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_11.webp?alt=media"
+        },
+        {
+          "id": "sport_12new",
+          "label": "Sport 12",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_12new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_12new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_13",
+          "label": "Sport 13",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_13.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_13.webp?alt=media"
+        },
+        {
+          "id": "sport_14new",
+          "label": "Sport 14",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_14new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_14new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_15",
+          "label": "Sport 15",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_15.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_15.webp?alt=media"
+        },
+        {
+          "id": "sport_16new",
+          "label": "Sport 16",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_16new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_16new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_17",
+          "label": "Sport 17",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_17.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_17.webp?alt=media"
+        },
+        {
+          "id": "sport_18new",
+          "label": "Sport 18",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_18new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_18new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_19",
+          "label": "Sport 19",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_19.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_19.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_20",
+          "label": "Sport 20",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_20.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_20.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_21",
+          "label": "Sport 21",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_21.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_21.webp?alt=media"
+        },
+        {
+          "id": "sport_22new",
+          "label": "Sport 22",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_22new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_22new.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_sport_23",
+          "label": "Sport 23",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_23.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Sport_23.webp?alt=media"
+        },
+        {
+          "id": "sport_24new",
+          "label": "Sport 24",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_24new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_24new.webp?alt=media"
+        },
+        {
+          "id": "sport_25new",
+          "label": "Sport 25",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_25new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_25new.webp?alt=media"
+        },
+        {
+          "id": "sport_26new",
+          "label": "Sport 26",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_26new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_26new.webp?alt=media"
+        },
+        {
+          "id": "sport_27new",
+          "label": "Sport 27",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_27new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_27new.webp?alt=media"
+        },
+        {
+          "id": "sport_28new",
+          "label": "Sport 28",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_28new.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sport_28new.webp?alt=media"
+        },
+        {
+          "id": "extra_cashback_pop",
+          "label": "Sport 29",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Extra_Cashback_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Extra_Cashback_pop.webp?alt=media"
+        },
+        {
+          "id": "football-new_pop",
+          "label": "Sport 30",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/football-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/football-new_pop.webp?alt=media"
+        },
+        {
+          "id": "horse-new_pop",
+          "label": "Sport 31",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/horse-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/horse-new_pop.webp?alt=media"
+        },
+        {
+          "id": "midweek_pop-up_icon_496x400",
+          "label": "Midweek Promo",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/MIDWEEK_Pop-Up_icon_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/MIDWEEK_Pop-Up_icon_496x400.webp?alt=media"
+        },
+        {
+          "id": "express_pop-up_icon_496x400",
+          "label": "Weekend Express",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/EXPRESS_Pop-Up_icon_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/EXPRESS_Pop-Up_icon_496x400.webp?alt=media"
+        },
+        {
+          "id": "predict_popup",
+          "label": "Predict",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Predict_popup.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Predict_popup.webp?alt=media"
+        },
+        {
+          "id": "predict_bet_popup",
+          "label": "Predict Bet",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Predict_Bet_popup.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Predict_Bet_popup.webp?alt=media"
+        },
+        {
+          "id": "weekend_promo_pop-up_icon",
+          "label": "Weekend Promo",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WEEKEND_PROMO_Pop-Up_icon.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WEEKEND_PROMO_Pop-Up_icon.webp?alt=media"
+        },
+        {
+          "id": "zero_margin_popup_496x400",
+          "label": "Zero margin",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/zero_margin_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/zero_margin_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "weekend_bonus_popup_496x400",
+          "label": "Weekend bonus",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/weekend_bonus_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/weekend_bonus_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "quiz_popup_496x400",
+          "label": "Quiz",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/quiz_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/quiz_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "money_bag_popup_496x400",
+          "label": "Money bag",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/money_bag_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/money_bag_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "midweek_bonus_popup_496x400",
+          "label": "Midweek bonus",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/midweek_bonus_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/midweek_bonus_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_vsport_popup_496x400",
+          "label": "Freebet v-sport",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_vsport_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_vsport_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_tennis_popup_496x400",
+          "label": "Freebet tennis",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_tennis_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_tennis_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_hockey_popup_496x400",
+          "label": "Freebet hockey",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_hockey_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_hockey_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_football_popup_496x400",
+          "label": "Freebet football",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_football_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_football_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_efootball_popup_496x400",
+          "label": "Freebet e-football",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_efootball_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_efootball_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_basketball_popup_496x400",
+          "label": "Freebet basketball",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_basketball_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_basketball_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_baseball_popup_496x400",
+          "label": "Freebet baseball",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_baseball_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_baseball_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "express_plus_popup_496x400",
+          "label": "Express plus",
+          "category": "Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/express_plus_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/express_plus_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_1",
+          "label": "E-Sport 1",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_1.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_2",
+          "label": "E-Sport 2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_2.webp?alt=media"
+        },
+        {
+          "id": "csport_3",
+          "label": "E-Sport 3",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_3.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_3.webp?alt=media"
+        },
+        {
+          "id": "csport_4",
+          "label": "E-Sport 4",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_4.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_4.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_5",
+          "label": "E-Sport 5",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_5.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_5.webp?alt=media"
+        },
+        {
+          "id": "csport_6",
+          "label": "E-Sport 6",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_6.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_6.webp?alt=media"
+        },
+        {
+          "id": "csport_7",
+          "label": "E-Sport 7",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_7.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/CSport_7.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_8",
+          "label": "E-Sport 8",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_8.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_8.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_9",
+          "label": "E-Sport 9",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_9.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_9.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_csport_10",
+          "label": "E-Sport 10",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_10.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_CSport_10.webp?alt=media"
+        },
+        {
+          "id": "vr-new_pop",
+          "label": "E-Sport 11",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/vr-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/vr-new_pop.webp?alt=media"
+        },
+        {
+          "id": "pop-up_100_fb",
+          "label": "+100 FB",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_100_FB.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_100_FB.webp?alt=media"
+        },
+        {
+          "id": "pop-up_100",
+          "label": "+100%",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_100.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_100.webp?alt=media"
+        },
+        {
+          "id": "pop-up_betinsurance",
+          "label": "Bet Insurance",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_BetInsurance.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_BetInsurance.webp?alt=media"
+        },
+        {
+          "id": "pop-up_cs2",
+          "label": "CS2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_CS2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_CS2.webp?alt=media"
+        },
+        {
+          "id": "pop-up_cybericon1",
+          "label": "Cyber Icon 1",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon1.webp?alt=media"
+        },
+        {
+          "id": "pop-up_cybericon2",
+          "label": "Cyber Icon 2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon2.webp?alt=media"
+        },
+        {
+          "id": "pop-up_cybericon3",
+          "label": "Cyber Icon 3",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon3.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cybericon3.webp?alt=media"
+        },
+        {
+          "id": "pop-up_cyberpercentage",
+          "label": "Cyber Percentage",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cyberpercentage.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_Cyberpercentage.webp?alt=media"
+        },
+        {
+          "id": "pop-up_dota2",
+          "label": "DOTA 2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_DOTA2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_DOTA2.webp?alt=media"
+        },
+        {
+          "id": "pop-up_dota2v2",
+          "label": "DOTA 2 v2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_DOTA2v2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_DOTA2v2.webp?alt=media"
+        },
+        {
+          "id": "pop-up_esportbonus",
+          "label": "E-Sport Bonus",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_esportbonus.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_esportbonus.webp?alt=media"
+        },
+        {
+          "id": "pop-up-escashback",
+          "label": "E-Sport Cashback",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up-esCashback.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up-esCashback.webp?alt=media"
+        },
+        {
+          "id": "pop-up_freebet1",
+          "label": "Freebet v1",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_freebet1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_freebet1.webp?alt=media"
+        },
+        {
+          "id": "pop-up_freebet2",
+          "label": "Freebet v2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_freebet2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_freebet2.webp?alt=media"
+        },
+        {
+          "id": "pop-up_gamequin",
+          "label": "Game Quin",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_gamequin.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_gamequin.webp?alt=media"
+        },
+        {
+          "id": "pop-up_king",
+          "label": "Game King",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_king.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_king.webp?alt=media"
+        },
+        {
+          "id": "pop-up_lol",
+          "label": "LOL",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_lol.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_lol.webp?alt=media"
+        },
+        {
+          "id": "pop-up_quiz",
+          "label": "Quiz",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_QUIZ.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_QUIZ.webp?alt=media"
+        },
+        {
+          "id": "pop-up_velorant",
+          "label": "Valorant",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_velorant.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pop-up_velorant.webp?alt=media"
+        },
+        {
+          "id": "esport_freebet_for_bet_characters",
+          "label": "Freebet for bet",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_freebet_for_bet_characters.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_freebet_for_bet_characters.webp?alt=media"
+        },
+        {
+          "id": "esport_freebet_for_bet_popup_496x400",
+          "label": "Freebet for bet 2",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_freebet_for_bet_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_freebet_for_bet_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "esport_quiz_popup_496x400",
+          "label": "Quiz",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_quiz_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_quiz_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "esport_risk_free_bet_popup_496x400",
+          "label": "Risk freebet",
+          "category": "E-Sport",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_risk_free_bet_popup_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/esport_risk_free_bet_popup_496x400.webp?alt=media"
+        },
+        {
+          "id": "badbeatjackpot",
+          "label": "Bad Beat Jackpot",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/BadBeatJackpot.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/BadBeatJackpot.webp?alt=media"
+        },
+        {
+          "id": "royalflush",
+          "label": "Royal Flush",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/RoyalFlush.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/RoyalFlush.webp?alt=media"
+        },
+        {
+          "id": "weeklyrakeback",
+          "label": "Weekly Rakeback",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WeeklyRakeback.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WeeklyRakeback.webp?alt=media"
+        },
+        {
+          "id": "welcomepokerbonus",
+          "label": "Welcome Poker",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WelcomePokerbonus.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/WelcomePokerbonus.webp?alt=media"
+        },
+        {
+          "id": "cards_new_pop",
+          "label": "Poker 1",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/cards_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/cards_new_pop.webp?alt=media"
+        },
+        {
+          "id": "other_new_pop",
+          "label": "Poker 2",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Other_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Other_new_pop.webp?alt=media"
+        },
+        {
+          "id": "card-new_pop",
+          "label": "Poker 3",
+          "category": "Poker",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/card-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/card-new_pop.webp?alt=media"
+        },
+        {
+          "id": "telegram",
+          "label": "TG",
+          "category": "SMM",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Telegram.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Telegram.webp?alt=media"
+        },
+        {
+          "id": "instagram",
+          "label": "Insta",
+          "category": "SMM",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Instagram.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Instagram.webp?alt=media"
+        },
+        {
+          "id": "vkontakte",
+          "label": "VK",
+          "category": "SMM",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Vkontakte.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Vkontakte.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_random_1",
+          "label": "Random 1",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_1.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_1.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_random_2",
+          "label": "Random 2",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_2.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_2.webp?alt=media"
+        },
+        {
+          "id": "random_3_popup",
+          "label": "Random 3",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Random_3_Popup.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Random_3_Popup.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_random_4",
+          "label": "Random 4",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_4.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_4.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_random_5",
+          "label": "Random 5",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_5.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_5.webp?alt=media"
+        },
+        {
+          "id": "redesign_pop_random_6",
+          "label": "Random 6",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_6.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/redesign_pop_Random_6.webp?alt=media"
+        },
+        {
+          "id": "random_7_popup",
+          "label": "Random 7",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/random_7_Popup.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/random_7_Popup.webp?alt=media"
+        },
+        {
+          "id": "random_8_popup",
+          "label": "Random 8",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/random_8_Popup.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/random_8_Popup.webp?alt=media"
+        },
+        {
+          "id": "increased_limits_pop",
+          "label": "Random 9",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Increased_Limits_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Increased_Limits_pop.webp?alt=media"
+        },
+        {
+          "id": "manager_pop",
+          "label": "Random 10",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Manager_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Manager_pop.webp?alt=media"
+        },
+        {
+          "id": "premium_pop",
+          "label": "Random 11",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Premium_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Premium_pop.webp?alt=media"
+        },
+        {
+          "id": "3d_new_pop",
+          "label": "Random 12",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/3D_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/3D_new_pop.webp?alt=media"
+        },
+        {
+          "id": "all_games_new_pop",
+          "label": "Random 13",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/All_games_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/All_games_new_pop.webp?alt=media"
+        },
+        {
+          "id": "asia_new_pop",
+          "label": "Random 14",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Asia_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Asia_new_pop.webp?alt=media"
+        },
+        {
+          "id": "books_new_pop",
+          "label": "Random 15",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Books_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Books_new_pop.webp?alt=media"
+        },
+        {
+          "id": "diamonds_new_pop",
+          "label": "Random 16",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Diamonds_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Diamonds_new_pop.webp?alt=media"
+        },
+        {
+          "id": "fruits_new_pop",
+          "label": "Random 17",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fruits_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fruits_new_pop.webp?alt=media"
+        },
+        {
+          "id": "fun_new_pop",
+          "label": "Random 18",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fun_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fun_new_pop.webp?alt=media"
+        },
+        {
+          "id": "gold_new_pop",
+          "label": "Random 19",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Gold_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Gold_new_pop.webp?alt=media"
+        },
+        {
+          "id": "hot_new_pop",
+          "label": "Random 20",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hot_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hot_new_pop.webp?alt=media"
+        },
+        {
+          "id": "leprechauns_new_pop",
+          "label": "Random 21",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Leprechauns_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Leprechauns_new_pop.webp?alt=media"
+        },
+        {
+          "id": "lucky_new_pop",
+          "label": "Random 22",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Lucky_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Lucky_new_pop.webp?alt=media"
+        },
+        {
+          "id": "magic_new_pop",
+          "label": "Random 23",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Magic_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Magic_new_pop.webp?alt=media"
+        },
+        {
+          "id": "megaways_new_pop",
+          "label": "Random 24",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Megaways_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Megaways_new_pop.webp?alt=media"
+        },
+        {
+          "id": "mines_new_pop",
+          "label": "Random 25",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Mines_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Mines_new_pop.webp?alt=media"
+        },
+        {
+          "id": "ne_new_pop",
+          "label": "Random 26",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Ne_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Ne_new_pop.webp?alt=media"
+        },
+        {
+          "id": "pinco_new_pop",
+          "label": "Random 27",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pinco_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/pinco_new_pop.webp?alt=media"
+        },
+        {
+          "id": "promo_icon_new_pop",
+          "label": "Random 28",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/promo_icon_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/promo_icon_new_pop.webp?alt=media"
+        },
+        {
+          "id": "vip_new_pop",
+          "label": "Random 29",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/vip_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/vip_new_pop.webp?alt=media"
+        },
+        {
+          "id": "popular_new_pop",
+          "label": "Random 30",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Popular_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Popular_new_pop.webp?alt=media"
+        },
+        {
+          "id": "odd-snew_pop",
+          "label": "Random 31",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/odd-snew_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/odds-new_pop.webp?alt=media"
+        },
+        {
+          "id": "property_crash-min_new_pop",
+          "label": "Random 32",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Property_Crash-min_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Property_Crash-min_new_pop.webp?alt=media"
+        },
+        {
+          "id": "qick_new_pop",
+          "label": "Random 33",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Qick_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Qick_new_pop.webp?alt=media"
+        },
+        {
+          "id": "royal_new_pop",
+          "label": "Random 34",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Royal_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Royal_new_pop.webp?alt=media"
+        },
+        {
+          "id": "tables_game_new_pop",
+          "label": "Random 35",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Tables_game_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Tables_game_new_pop.webp?alt=media"
+        },
+        {
+          "id": "vegas_new_pop",
+          "label": "Random 36",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Vegas_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Vegas_new_pop.webp?alt=media"
+        },
+        {
+          "id": "wild_new_pop",
+          "label": "Random 37",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Wild_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Wild_new_pop.webp?alt=media"
+        },
+        {
+          "id": "crown-new_pop",
+          "label": "Random 38",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/crown-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/crown-new_pop.webp?alt=media"
+        },
+        {
+          "id": "roket-new_pop",
+          "label": "Random 39",
+          "category": "Random",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/roket-new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/roket-new_pop.webp?alt=media"
+        },
+        {
+          "id": "zero_margin_popup_ca_496x400",
+          "label": "Zero margin",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/zero_margin_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/zero_margin_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "weekend_bonus_popup_ca_496x400",
+          "label": "Weekend bonus",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/weekend_bonus_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/weekend_bonus_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "quiz_popup_ca_496x400",
+          "label": "Quiz",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/quiz_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/quiz_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "money_bag_popup_ca_496x400",
+          "label": "Money bag",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/money_bag_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/money_bag_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "midweek_bonus_popup_ca_496x400",
+          "label": "Midweek bonus",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/midweek_bonus_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/midweek_bonus_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_vsport_popup_ca_496x400",
+          "label": "Freebet v-sport",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_vsport_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_vsport_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_tennis_popup_ca_496x400",
+          "label": "Freebet tennis",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_tennis_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_tennis_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_hockey_popup_ca_496x400",
+          "label": "Freebet hockey",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_hockey_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_hockey_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_football_popup_ca_496x400",
+          "label": "Freebet football",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_football_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_football_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_efootball_popup_ca_496x400",
+          "label": "Freebet e-football",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_efootball_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_efootball_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_basketball_popup_ca_496x400",
+          "label": "Freebet basketball",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_basketball_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_basketball_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "freebet_baseball_popup_ca_496x400",
+          "label": "Freebet baseball",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_baseball_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/freebet_baseball_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "express_plus_popup_ca_496x400",
+          "label": "Express plus",
+          "category": "Canada",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/express_plus_popup_ca_496x400.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/express_plus_popup_ca_496x400.webp?alt=media"
+        },
+        {
+          "id": "christmas_new_pop",
+          "label": "Thematic 1",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Christmas_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Christmas_new_pop.webp?alt=media"
+        },
+        {
+          "id": "crazy_new_pop",
+          "label": "Thematic 2",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Crazy_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Crazy_new_pop.webp?alt=media"
+        },
+        {
+          "id": "dragon_new_pop",
+          "label": "Thematic 3",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Dragon_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Dragon_new_pop.webp?alt=media"
+        },
+        {
+          "id": "egypt_new_pop",
+          "label": "Thematic 4",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Egypt_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Egypt_new_pop.webp?alt=media"
+        },
+        {
+          "id": "fantasy_new_pop",
+          "label": "Thematic 5",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fantasy_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fantasy_new_pop.webp?alt=media"
+        },
+        {
+          "id": "fish_new_pop",
+          "label": "Thematic 6",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fish_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Fish_new_pop.webp?alt=media"
+        },
+        {
+          "id": "girls_new_pop",
+          "label": "Thematic 7",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/girls_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/girls_new_pop.webp?alt=media"
+        },
+        {
+          "id": "hellowin_new_pop",
+          "label": "Thematic 8",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hellowin_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hellowin_new_pop.webp?alt=media"
+        },
+        {
+          "id": "hollywood_new_pop",
+          "label": "Thematic 9",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hollywood_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Hollywood_new_pop.webp?alt=media"
+        },
+        {
+          "id": "horror_new_pop",
+          "label": "Thematic 10",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Horror_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Horror_new_pop.webp?alt=media"
+        },
+        {
+          "id": "irish_new_pop",
+          "label": "Thematic 11",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Irish_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Irish_new_pop.webp?alt=media"
+        },
+        {
+          "id": "mythology_new_pop",
+          "label": "Thematic 12",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Mythology_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Mythology_new_pop.webp?alt=media"
+        },
+        {
+          "id": "pirates_new_pop",
+          "label": "Thematic 13",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Pirates_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Pirates_new_pop.webp?alt=media"
+        },
+        {
+          "id": "sexy_new_pop",
+          "label": "Thematic 14",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sexy_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Sexy_new_pop.webp?alt=media"
+        },
+        {
+          "id": "space_new_pop",
+          "label": "Thematic 15",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Space_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Space_new_pop.webp?alt=media"
+        },
+        {
+          "id": "animals_new_pop",
+          "label": "Thematic 16",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Animals_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Animals_new_pop.webp?alt=media"
+        },
+        {
+          "id": "jungle_new_pop",
+          "label": "Thematic 17",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Jungle_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Jungle_new_pop.webp?alt=media"
+        },
+        {
+          "id": "party_new_pop",
+          "label": "Thematic 18",
+          "category": "Thematic",
+          "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Party_new_pop.png?alt=media",
+          "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Party_new_pop.webp?alt=media"
+        }
       ]
     },
     {

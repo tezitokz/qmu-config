@@ -24,6 +24,18 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 8, 2026 — PINCO Pop-up artwork (v3.0.38)
+
+PINCO Pop-up can select from 181 public PNG/WebP image pairs across Casino,
+Sport, E-Sport, Poker, SMM, Random, Canada and Thematic. The catalog uses the
+496 × 400 Pop-up variants from the public image CDN. Kumo 0.23.371 shows the
+gallery when Image has no Drive folder. A selected image supplies both formats
+to the unsaved BO draft.
+
+This is a compatible addition to format 11. The other 624 ZIP entries are
+byte-identical to v3.0.37. Download and reinstall the latest ZIP through
+Settings → Config after updating Kumo.
+
 ## November 11, 2026 — PINCO regional currency profiles (v3.0.37)
 
 PINCO currency profiles follow the task's country. Russian copy for Central
