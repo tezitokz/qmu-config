@@ -11,7 +11,7 @@ executable code and no private user drafts or personal settings.
 2. Open Kumo Settings.
 3. Choose **Install config** and select the downloaded ZIP.
 
-The current package version is **11**. Kumo keeps drafts and personal settings
+The current package version is **12**. Kumo keeps drafts and personal settings
 when this package is installed, replaced or reset.
 
 ## Package layout
@@ -23,6 +23,15 @@ when this package is installed, replaced or reset.
 - `qmu/core-layouts/` — company Email reference layouts;
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
+
+## December 12, 2026 — Configuration 12 (v3.0.39)
+
+Kumo **0.23.384** requires format **12**. Update Kumo, then use
+Settings → Config to download and install the current ZIP. The package
+update keeps saved work and settings.
+
+The format marker advances from 11 to 12. The other 624 package entries
+retain the v3.0.38 bytes.
 
 ## December 8, 2026 — PINCO Pop-up artwork (v3.0.38)
 

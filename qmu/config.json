@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": 11,
+  "configVersion": 12,
   "company": {
     "id": "company-workspace",
     "name": "Company Workspace"
