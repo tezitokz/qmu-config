@@ -11,7 +11,7 @@ executable code and no private user drafts or personal settings.
 2. Open Kumo Settings.
 3. Choose **Install config** and select the downloaded ZIP.
 
-The current package version is **12**. Kumo keeps drafts and personal settings
+The current package version is **13**. Kumo keeps drafts and personal settings
 when this package is installed, replaced or reset.
 
 ## Package layout
@@ -23,6 +23,14 @@ when this package is installed, replaced or reset.
 - `qmu/core-layouts/` — company Email reference layouts;
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
+
+## December 18, 2026 — Configuration 13 (v3.0.40)
+
+Update Kumo to **0.23.430** and install format **13** in Settings → Config.
+The PINCO profile adds English to Russian and Kazakh for Poker notifications
+targeting RU and KZ together. The rule covers Push, NC Bell, NC Toast and
+Pop-up. It uses the English source copy. Other products, single-country
+tasks, SMS and Email keep their existing language settings.
 
 ## December 12, 2026 — Configuration 12 (v3.0.39)
 

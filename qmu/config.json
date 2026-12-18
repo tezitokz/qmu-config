@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": 12,
+  "configVersion": 13,
   "company": {
     "id": "company-workspace",
     "name": "Company Workspace"
@@ -2310,6 +2310,24 @@
           "path": "/mobile"
         }
       },
+      "notificationLanguageRules": [
+        {
+          "product": "Poker",
+          "geos": [
+            "RU",
+            "KZ"
+          ],
+          "channels": [
+            "Push",
+            "NC-Bell",
+            "NC-Toast",
+            "Pop-Up"
+          ],
+          "languages": [
+            "EN"
+          ]
+        }
+      ],
       "boEmailTestVariants": {
         "variants": [
           {
