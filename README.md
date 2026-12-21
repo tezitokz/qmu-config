@@ -24,6 +24,12 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 21, 2026 — Tournament artwork (v3.0.42)
+
+Kumo 0.23.435 uses the optional trophy image on BO tournament prize panels.
+Refresh **Settings → Config → Update from GitHub** for the artwork.
+Format 13 remains compatible. Campaign banners are selected separately.
+
 ## December 21, 2026 — BO Email (v3.0.41)
 
 Use Kumo 0.23.434 or later. Refresh **Settings → Config → Update from GitHub**
