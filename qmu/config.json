@@ -305,7 +305,8 @@
         "ru",
         "kz",
         "kg",
-        "az"
+        "az",
+        "en"
       ],
       "features": {
         "socialPresets": [
@@ -339,9 +340,14 @@
           "ru": "ru",
           "kz": "ru",
           "kg": "ru",
-          "az": "ru"
-        }
-      }
+          "az": "ru",
+          "mailru": "ru",
+          "en": "ru"
+        },
+        "ctaWeight": 700,
+        "boMailru": true
+      },
+      "description": "Russian, Kazakh, Kyrgyz and Azerbaijani with optional English."
     }
   ],
   "emailGameAssets": [
@@ -6785,26 +6791,41 @@
       "boEmailVariableProfiles": {
         "zazino": {
           "regions": {
+            "RU": "Russia",
             "KZ": "Kazakhstan",
             "KG": "Kyrgyzstan",
             "AZ": "Azerbaijan"
           },
           "currencies": {
+            "RUB": "Russian Ruble",
             "KZT": "Tenge",
             "KGS": "Som",
-            "AZN": "Azerbaijanian Manat"
+            "AZN": "Azerbaijanian Manat",
+            "USD": "US Dollar"
           },
           "languageSelection": {
             "ru": {
-              "regions": [],
-              "currencies": []
+              "regions": [
+                "RU",
+                "KZ",
+                "KG",
+                "AZ"
+              ],
+              "currencies": [
+                "RUB",
+                "KZT",
+                "KGS",
+                "AZN",
+                "USD"
+              ]
             },
             "kg": {
               "regions": [
                 "KG"
               ],
               "currencies": [
-                "KGS"
+                "KGS",
+                "USD"
               ]
             },
             "az": {
@@ -6812,7 +6833,8 @@
                 "AZ"
               ],
               "currencies": [
-                "AZN"
+                "AZN",
+                "USD"
               ]
             },
             "kk": {
@@ -6820,11 +6842,49 @@
                 "KZ"
               ],
               "currencies": [
-                "KZT"
+                "KZT",
+                "USD"
+              ]
+            },
+            "en": {
+              "regions": [
+                "RU",
+                "KZ",
+                "KG",
+                "AZ"
+              ],
+              "currencies": [
+                "RUB",
+                "KZT",
+                "KGS",
+                "AZN",
+                "USD"
               ]
             }
           },
-          "defaults": {}
+          "defaults": {},
+          "currencyFormats": {
+            "RUB": {
+              "unit": "₽",
+              "position": "suffix"
+            },
+            "KZT": {
+              "unit": "₸",
+              "position": "suffix"
+            },
+            "KGS": {
+              "unit": "⊆",
+              "position": "suffix"
+            },
+            "AZN": {
+              "unit": "₼",
+              "position": "suffix"
+            },
+            "USD": {
+              "unit": "$",
+              "position": "prefix"
+            }
+          }
         }
       },
       "emailDesign": {
@@ -6835,14 +6895,14 @@
         "accent": "#00f6ff",
         "cta": "#071875",
         "ctaForeground": "#ffffff",
-        "headingSize": 32,
-        "headingLine": 38,
-        "subtitleSize": 22,
-        "subtitleLine": 26,
-        "sectionSize": 24,
-        "sectionLine": 29,
-        "bodySize": 20,
-        "bodyLine": 24,
+        "headingSize": 22,
+        "headingLine": 26,
+        "subtitleSize": 18,
+        "subtitleLine": 24,
+        "sectionSize": 16,
+        "sectionLine": 24,
+        "bodySize": 14,
+        "bodyLine": 21,
         "ctaSize": 16,
         "ctaLine": 40,
         "ctaRadius": 32,
@@ -6858,7 +6918,9 @@
       },
       "assets": {
         "defaultBanner": "https://iznvff.stripocdn.email/content/guids/CABINET_58e378fba64a6a252de0fae588f67813eb67104d88da4e6f383037e32ca6b03a/images/property_1desktop_t04.png",
-        "android": "https://iznvff.stripocdn.email/content/guids/CABINET_bb551308e19e51037b4e4cad9c0ecc2a953e44951d7cf193fae46955cfb7e4e5/images/download_android_1.png"
+        "android": "https://iznvff.stripocdn.email/content/guids/CABINET_bb551308e19e51037b4e4cad9c0ecc2a953e44951d7cf193fae46955cfb7e4e5/images/download_android_1.png",
+        "mailLogo": "https://iznvff.stripocdn.email/content/guids/CABINET_58e378fba64a6a252de0fae588f67813eb67104d88da4e6f383037e32ca6b03a/images/property_1desktop.png",
+        "annotationLogo": "https://iznvff.stripocdn.email/content/guids/CABINET_58e378fba64a6a252de0fae588f67813eb67104d88da4e6f383037e32ca6b03a/images/property_1desktop.png"
       },
       "emailFooterCopy": {
         "ru": {
@@ -6914,7 +6976,104 @@
           "html": "qmu/profiles/company-3/email-templates/android.html",
           "originalHTML": "qmu/profiles/company-3/email-templates/originals/android.html"
         }
-      ]
+      ],
+      "boEmailOrigins": [
+        "https://bo.base-zazino.com"
+      ],
+      "boEmailDestinations": {
+        "game": {
+          "label": "Main Casino game ID",
+          "actionKey": "openCasinoGameID"
+        },
+        "internal": {
+          "label": "Internal link",
+          "actionKey": "openInternalLink",
+          "path": "/mobile"
+        }
+      },
+      "boEmailTestVariants": {
+        "variants": [
+          {
+            "geo": "RU",
+            "language": "RU",
+            "currency": "RUB"
+          },
+          {
+            "geo": "KZ",
+            "language": "RU",
+            "currency": "KZT"
+          },
+          {
+            "geo": "KZ",
+            "language": "KK",
+            "currency": "KZT"
+          },
+          {
+            "geo": "KG",
+            "language": "RU",
+            "currency": "KGS"
+          },
+          {
+            "geo": "KG",
+            "language": "KY",
+            "currency": "KGS"
+          },
+          {
+            "geo": "AZ",
+            "language": "RU",
+            "currency": "AZN"
+          },
+          {
+            "geo": "AZ",
+            "language": "AZ",
+            "currency": "AZN"
+          }
+        ],
+        "optional": {
+          "label": "EN",
+          "variants": [
+            {
+              "geo": "RU",
+              "language": "EN",
+              "currency": "RUB"
+            },
+            {
+              "geo": "KZ",
+              "language": "EN",
+              "currency": "KZT"
+            },
+            {
+              "geo": "KG",
+              "language": "EN",
+              "currency": "KGS"
+            },
+            {
+              "geo": "AZ",
+              "language": "EN",
+              "currency": "AZN"
+            }
+          ]
+        },
+        "aliases": {
+          "RUKZ": [
+            "RU",
+            "KZ"
+          ],
+          "KZRU": [
+            "RU",
+            "KZ"
+          ],
+          "RUKZKG": [
+            "RU",
+            "KZ",
+            "KG"
+          ],
+          "KZKG": [
+            "KZ",
+            "KG"
+          ]
+        }
+      }
     }
   ],
   "emailAssets": {
@@ -7358,14 +7517,40 @@
             "fs",
             "free spins",
             "фс",
-            "фриспин"
+            "фриспин",
+            "спин",
+            "freespin",
+            "free spin"
           ]
         },
         {
           "id": "bonus-2",
           "name": "Birthday bonus",
           "url": "https://iznvff.stripocdn.email/content/guids/CABINET_aa7f31f341b5853328a70057c8444c9883eb4a6c5d5f93b2b6053b993f9553bb/images/birthdaybonusv22_1.png",
-          "keywords": []
+          "keywords": [
+            "birthday",
+            "день рождения",
+            "дня рождения",
+            "туған күн",
+            "туулган күн",
+            "ad günü"
+          ]
+        },
+        {
+          "id": "bonus-3",
+          "name": "Gift box",
+          "url": "https://iznvff.stripocdn.email/content/guids/CABINET_e71c3c89d862c64eb6157a75bbab3ce9740736ec48eb6dcf9dbecb9c08105cd7/images/giftboxmoney2x.png",
+          "keywords": [
+            "gift box",
+            "giftbox",
+            "подарок",
+            "подарки",
+            "bonus",
+            "бонус",
+            "сыйлық",
+            "белек",
+            "hədiyyə"
+          ]
         }
       ],
       "banners": [

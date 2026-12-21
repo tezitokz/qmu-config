@@ -24,6 +24,16 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 21, 2026 — BO Email (v3.0.41)
+
+Use Kumo 0.23.434 or later. Refresh **Settings → Config → Update from GitHub**
+even if the existing package uses format 13. The format is unchanged.
+
+The additional BO profile includes four country settings, five email
+languages, a separate Russian mail.ru layout, regional currency formatting,
+test variants and card artwork. Reinstalling preserves settings and drafts.
+Enable **Settings → Email → Kumo in BO** for the selected project and reload BO.
+
 ## December 18, 2026 — Configuration 13 (v3.0.40)
 
 Update Kumo to **0.23.430** and install format **13** in Settings → Config.
