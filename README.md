@@ -24,6 +24,14 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 22, 2026 — Notification artwork (v3.0.43)
+
+Use Kumo 0.23.452 or later and reinstall via **Settings → Config → Update from GitHub**.
+The Zazino profile adds 11 Bell icons (50 × 50), 12 Toast images (176 × 176)
+and 48 Pop-up images (496 × 400) across Casino, Sport and E-Sport.
+Every selection includes a transparent PNG and WebP pair below 200 KB per file.
+Images retain their proportions. The format remains 13.
+
 ## December 21, 2026 — Tournament artwork (v3.0.42)
 
 Kumo 0.23.435 uses the optional trophy image on BO tournament prize panels.

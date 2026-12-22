@@ -7074,7 +7074,828 @@
             "KG"
           ]
         }
-      }
+      },
+      "bellImages": [
+        {
+          "id": "zaz-bell-info",
+          "label": "Info",
+          "aliases": [
+            "info fill",
+            "information",
+            "информация",
+            "инфо",
+            "bell"
+          ],
+          "keywords": [
+            "Info",
+            "info fill",
+            "information",
+            "информация",
+            "инфо",
+            "bell"
+          ],
+          "priority": 1,
+          "png": "qmu/profiles/company-3/notifications/bell/info.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/info.webp"
+        },
+        {
+          "id": "zaz-bell-bonus",
+          "label": "Bonus",
+          "aliases": [
+            "bonus1",
+            "бонус",
+            "бонусы",
+            "reward"
+          ],
+          "keywords": [
+            "Bonus",
+            "бонус",
+            "бонусы",
+            "reward"
+          ],
+          "priority": 2,
+          "png": "qmu/profiles/company-3/notifications/bell/bonus.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/bonus.webp"
+        },
+        {
+          "id": "zaz-bell-gift",
+          "label": "Gift",
+          "aliases": [
+            "giftbox",
+            "giftbox_50",
+            "подарок",
+            "подарки",
+            "приз"
+          ],
+          "keywords": [
+            "Gift",
+            "giftbox",
+            "подарок",
+            "подарки",
+            "приз"
+          ],
+          "priority": 3,
+          "png": "qmu/profiles/company-3/notifications/bell/gift.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/gift.webp"
+        },
+        {
+          "id": "zaz-bell-trophy",
+          "label": "Trophy",
+          "aliases": [
+            "giftbox11",
+            "giftbox-1",
+            "кубок",
+            "турнир",
+            "tournament",
+            "победа",
+            "winner"
+          ],
+          "keywords": [
+            "Trophy",
+            "кубок",
+            "турнир",
+            "tournament",
+            "победа",
+            "winner"
+          ],
+          "priority": 4,
+          "png": "qmu/profiles/company-3/notifications/bell/trophy.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/trophy.webp"
+        },
+        {
+          "id": "zaz-bell-logo",
+          "label": "Zazino",
+          "aliases": [
+            "Zazino-1",
+            "логотип",
+            "logo"
+          ],
+          "keywords": [
+            "Zazino",
+            "логотип",
+            "logo"
+          ],
+          "priority": 5,
+          "png": "qmu/profiles/company-3/notifications/bell/logo.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/logo.webp"
+        },
+        {
+          "id": "zaz-bell-new",
+          "label": "New",
+          "aliases": [
+            "новинка",
+            "новый",
+            "новые",
+            "новости"
+          ],
+          "keywords": [
+            "New",
+            "новинка",
+            "новый",
+            "новые",
+            "новости"
+          ],
+          "priority": 6,
+          "png": "qmu/profiles/company-3/notifications/bell/new.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/new.webp"
+        },
+        {
+          "id": "zaz-bell-chat",
+          "label": "Chat",
+          "aliases": [
+            "чат",
+            "сообщение",
+            "message"
+          ],
+          "keywords": [
+            "Chat",
+            "чат",
+            "сообщение",
+            "message"
+          ],
+          "priority": 7,
+          "png": "qmu/profiles/company-3/notifications/bell/chat.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/chat.webp"
+        },
+        {
+          "id": "zaz-bell-success",
+          "label": "Payment success",
+          "aliases": [
+            "Alert_ success",
+            "платеж",
+            "платёж",
+            "выплата",
+            "payment"
+          ],
+          "keywords": [
+            "Payment success",
+            "платеж",
+            "платёж",
+            "выплата",
+            "payment"
+          ],
+          "priority": 8,
+          "png": "qmu/profiles/company-3/notifications/bell/success.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/success.webp"
+        },
+        {
+          "id": "zaz-bell-tools",
+          "label": "Maintenance",
+          "aliases": [
+            "icon option-1",
+            "техработы",
+            "технические работы",
+            "tools"
+          ],
+          "keywords": [
+            "Maintenance",
+            "техработы",
+            "технические работы",
+            "tools"
+          ],
+          "priority": 9,
+          "png": "qmu/profiles/company-3/notifications/bell/tools.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/tools.webp"
+        },
+        {
+          "id": "zaz-bell-alert",
+          "label": "Warning",
+          "aliases": [
+            "icon option-2",
+            "внимание",
+            "warning",
+            "alert"
+          ],
+          "keywords": [
+            "Warning",
+            "внимание",
+            "warning",
+            "alert"
+          ],
+          "priority": 10,
+          "png": "qmu/profiles/company-3/notifications/bell/alert.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/alert.webp"
+        },
+        {
+          "id": "zaz-bell-shield",
+          "label": "Security",
+          "aliases": [
+            "icon option",
+            "безопасность",
+            "защита",
+            "верификация",
+            "shield"
+          ],
+          "keywords": [
+            "Security",
+            "безопасность",
+            "защита",
+            "верификация",
+            "shield"
+          ],
+          "priority": 11,
+          "png": "qmu/profiles/company-3/notifications/bell/shield.png",
+          "webp": "qmu/profiles/company-3/notifications/bell/shield.webp"
+        }
+      ],
+      "toastImages": [
+        {
+          "id": "zaz-toast-new",
+          "label": "New",
+          "aliases": [
+            "Property 1=bonus 1",
+            "bonus 1",
+            "новинка",
+            "новый",
+            "новые",
+            "новости"
+          ],
+          "keywords": [
+            "New",
+            "новинка",
+            "новый",
+            "новые",
+            "новости"
+          ],
+          "priority": 1,
+          "png": "qmu/profiles/company-3/notifications/toast/new.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/new.webp"
+        },
+        {
+          "id": "zaz-toast-cherry",
+          "label": "Cherry",
+          "aliases": [
+            "Property 1=bonus 2",
+            "bonus 2",
+            "вишня",
+            "cherry"
+          ],
+          "keywords": [
+            "Cherry",
+            "вишня",
+            "cherry"
+          ],
+          "priority": 2,
+          "png": "qmu/profiles/company-3/notifications/toast/cherry.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/cherry.webp"
+        },
+        {
+          "id": "zaz-toast-chip",
+          "label": "Chip",
+          "aliases": [
+            "Property 1=bonus-1 1",
+            "bonus-1 1",
+            "фишка",
+            "chip"
+          ],
+          "keywords": [
+            "Chip",
+            "фишка",
+            "chip"
+          ],
+          "priority": 3,
+          "png": "qmu/profiles/company-3/notifications/toast/chip.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/chip.webp"
+        },
+        {
+          "id": "zaz-toast-chat",
+          "label": "Chat",
+          "aliases": [
+            "Property 1=bonus-2 1",
+            "bonus-2 1",
+            "чат",
+            "сообщение",
+            "message"
+          ],
+          "keywords": [
+            "Chat",
+            "чат",
+            "сообщение",
+            "message"
+          ],
+          "priority": 4,
+          "png": "qmu/profiles/company-3/notifications/toast/chat.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/chat.webp"
+        },
+        {
+          "id": "zaz-toast-trophy",
+          "label": "Trophy",
+          "aliases": [
+            "Property 1=bonus-3 1",
+            "bonus-3 1",
+            "giftbox11",
+            "giftbox-1",
+            "кубок",
+            "турнир",
+            "tournament",
+            "победа",
+            "winner"
+          ],
+          "keywords": [
+            "Trophy",
+            "кубок",
+            "турнир",
+            "tournament",
+            "победа",
+            "winner"
+          ],
+          "priority": 5,
+          "png": "qmu/profiles/company-3/notifications/toast/trophy.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/trophy.webp"
+        },
+        {
+          "id": "zaz-toast-maintenance",
+          "label": "Maintenance",
+          "aliases": [
+            "Property 1=bonus-4 1",
+            "bonus-4 1",
+            "icon option-1",
+            "техработы",
+            "технические работы",
+            "tools"
+          ],
+          "keywords": [
+            "Maintenance",
+            "техработы",
+            "технические работы",
+            "tools"
+          ],
+          "priority": 6,
+          "png": "qmu/profiles/company-3/notifications/toast/maintenance.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/maintenance.webp"
+        },
+        {
+          "id": "zaz-toast-gift",
+          "label": "Gift",
+          "aliases": [
+            "Property 1=bonus-5 1",
+            "bonus-5 1",
+            "giftbox",
+            "giftbox_50",
+            "подарок",
+            "подарки",
+            "приз"
+          ],
+          "keywords": [
+            "Gift",
+            "giftbox",
+            "подарок",
+            "подарки",
+            "приз"
+          ],
+          "priority": 7,
+          "png": "qmu/profiles/company-3/notifications/toast/gift.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/gift.webp"
+        },
+        {
+          "id": "zaz-toast-warning",
+          "label": "Warning",
+          "aliases": [
+            "Property 1=bonus-6 1",
+            "bonus-6 1",
+            "icon option-2",
+            "внимание",
+            "warning",
+            "alert"
+          ],
+          "keywords": [
+            "Warning",
+            "внимание",
+            "warning",
+            "alert"
+          ],
+          "priority": 8,
+          "png": "qmu/profiles/company-3/notifications/toast/warning.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/warning.webp"
+        },
+        {
+          "id": "zaz-toast-payment-success",
+          "label": "Payment success",
+          "aliases": [
+            "Property 1=bonus-7 1",
+            "bonus-7 1",
+            "Alert_ success",
+            "платеж",
+            "платёж",
+            "выплата",
+            "payment"
+          ],
+          "keywords": [
+            "Payment success",
+            "платеж",
+            "платёж",
+            "выплата",
+            "payment"
+          ],
+          "priority": 9,
+          "png": "qmu/profiles/company-3/notifications/toast/payment-success.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/payment-success.webp"
+        },
+        {
+          "id": "zaz-toast-zazino",
+          "label": "Zazino",
+          "aliases": [
+            "Property 1=bonus-8 1",
+            "bonus-8 1",
+            "Zazino-1",
+            "логотип",
+            "logo"
+          ],
+          "keywords": [
+            "Zazino",
+            "логотип",
+            "logo"
+          ],
+          "priority": 10,
+          "png": "qmu/profiles/company-3/notifications/toast/zazino.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/zazino.webp"
+        },
+        {
+          "id": "zaz-toast-security",
+          "label": "Security",
+          "aliases": [
+            "Property 1=bonus-9 1",
+            "bonus-9 1",
+            "icon option",
+            "безопасность",
+            "защита",
+            "верификация",
+            "shield"
+          ],
+          "keywords": [
+            "Security",
+            "безопасность",
+            "защита",
+            "верификация",
+            "shield"
+          ],
+          "priority": 11,
+          "png": "qmu/profiles/company-3/notifications/toast/security.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/security.webp"
+        },
+        {
+          "id": "zaz-toast-info",
+          "label": "Info",
+          "aliases": [
+            "Property 1=bonus-10 1",
+            "bonus-10 1",
+            "info fill",
+            "information",
+            "информация",
+            "инфо",
+            "bell"
+          ],
+          "keywords": [
+            "Info",
+            "info fill",
+            "information",
+            "информация",
+            "инфо",
+            "bell"
+          ],
+          "priority": 12,
+          "png": "qmu/profiles/company-3/notifications/toast/info.png",
+          "webp": "qmu/profiles/company-3/notifications/toast/info.webp"
+        }
+      ],
+      "bundledPopupImages": [
+        {
+          "id": "zaz-popup-casino-1",
+          "label": "Casino 1 · VIP chips",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-1.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-1.webp"
+        },
+        {
+          "id": "zaz-popup-casino-2",
+          "label": "Casino 2 · Crowned dice",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-2.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-2.webp"
+        },
+        {
+          "id": "zaz-popup-casino-3",
+          "label": "Casino 3 · Chip",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-3.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-3.webp"
+        },
+        {
+          "id": "zaz-popup-casino-4",
+          "label": "Casino 4 · Slots",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-4.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-4.webp"
+        },
+        {
+          "id": "zaz-popup-casino-5",
+          "label": "Casino 5 · Free Spins",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-5.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-5.webp"
+        },
+        {
+          "id": "zaz-popup-casino-6",
+          "label": "Casino 6 · Money bag",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-6.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-6.webp"
+        },
+        {
+          "id": "zaz-popup-casino-7",
+          "label": "Casino 7 · Bonus money",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-7.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-7.webp"
+        },
+        {
+          "id": "zaz-popup-casino-8",
+          "label": "Casino 8 · Quiz",
+          "category": "Casino",
+          "png": "qmu/profiles/company-3/notifications/popup/casino-8.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/casino-8.webp"
+        },
+        {
+          "id": "zaz-popup-sport-1",
+          "label": "Sport 1 · Sport",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-1.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-1.webp"
+        },
+        {
+          "id": "zaz-popup-sport-2",
+          "label": "Sport 2 · Tennis",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-2.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-2.webp"
+        },
+        {
+          "id": "zaz-popup-sport-3",
+          "label": "Sport 3 · Freebet",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-3.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-3.webp"
+        },
+        {
+          "id": "zaz-popup-sport-4",
+          "label": "Sport 4 · Jackpot",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-4.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-4.webp"
+        },
+        {
+          "id": "zaz-popup-sport-5",
+          "label": "Sport 5 · Trophy",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-5.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-5.webp"
+        },
+        {
+          "id": "zaz-popup-sport-6",
+          "label": "Sport 6 · Cricket",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-6.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-6.webp"
+        },
+        {
+          "id": "zaz-popup-sport-7",
+          "label": "Sport 7 · Tennis timer",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-7.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-7.webp"
+        },
+        {
+          "id": "zaz-popup-sport-8",
+          "label": "Sport 8 · Basketball timer",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-8.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-8.webp"
+        },
+        {
+          "id": "zaz-popup-sport-9",
+          "label": "Sport 9 · Football timer",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-9.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-9.webp"
+        },
+        {
+          "id": "zaz-popup-sport-10",
+          "label": "Sport 10 · Hockey timer",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-10.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-10.webp"
+        },
+        {
+          "id": "zaz-popup-sport-11",
+          "label": "Sport 11 · Quiz",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-11.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-11.webp"
+        },
+        {
+          "id": "zaz-popup-sport-12",
+          "label": "Sport 12 · Bore draw",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-12.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-12.webp"
+        },
+        {
+          "id": "zaz-popup-sport-13",
+          "label": "Sport 13 · Double",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-13.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-13.webp"
+        },
+        {
+          "id": "zaz-popup-sport-14",
+          "label": "Sport 14 · Multi bonus",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-14.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-14.webp"
+        },
+        {
+          "id": "zaz-popup-sport-15",
+          "label": "Sport 15 · Cashback",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-15.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-15.webp"
+        },
+        {
+          "id": "zaz-popup-sport-16",
+          "label": "Sport 16 · Checklist",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-16.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-16.webp"
+        },
+        {
+          "id": "zaz-popup-sport-17",
+          "label": "Sport 17 · Bet of the day",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-17.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-17.webp"
+        },
+        {
+          "id": "zaz-popup-sport-18",
+          "label": "Sport 18 · Hourglass",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-18.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-18.webp"
+        },
+        {
+          "id": "zaz-popup-sport-19",
+          "label": "Sport 19 · Money bag",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-19.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-19.webp"
+        },
+        {
+          "id": "zaz-popup-sport-20",
+          "label": "Sport 20 · Sport bonus",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-20.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-20.webp"
+        },
+        {
+          "id": "zaz-popup-sport-21",
+          "label": "Sport 21 · Energy",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-21.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-21.webp"
+        },
+        {
+          "id": "zaz-popup-sport-22",
+          "label": "Sport 22 · Zero margin",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-22.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-22.webp"
+        },
+        {
+          "id": "zaz-popup-sport-23",
+          "label": "Sport 23 · Coupon",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-23.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-23.webp"
+        },
+        {
+          "id": "zaz-popup-sport-24",
+          "label": "Sport 24 · E-Sport",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-24.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-24.webp"
+        },
+        {
+          "id": "zaz-popup-sport-25",
+          "label": "Sport 25 · Hockey Freebet",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-25.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-25.webp"
+        },
+        {
+          "id": "zaz-popup-sport-26",
+          "label": "Sport 26 · Football Freebet",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-26.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-26.webp"
+        },
+        {
+          "id": "zaz-popup-sport-27",
+          "label": "Sport 27 · Basketball Freebet",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-27.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-27.webp"
+        },
+        {
+          "id": "zaz-popup-sport-30",
+          "label": "Sport 30 · Warning",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-30.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-30.webp"
+        },
+        {
+          "id": "zaz-popup-sport-31",
+          "label": "Sport 31 · Unlock",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-31.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-31.webp"
+        },
+        {
+          "id": "zaz-popup-sport-32",
+          "label": "Sport 32 · Verified",
+          "category": "Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/sport-32.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/sport-32.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-1",
+          "label": "E-Sport 1 · Gamepad",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-1.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-1.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-2",
+          "label": "E-Sport 2 · Dota 2",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-2.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-2.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-3",
+          "label": "E-Sport 3 · Counter-Strike",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-3.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-3.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-4",
+          "label": "E-Sport 4 · League of Legends",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-4.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-4.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-5",
+          "label": "E-Sport 5 · Valorant",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-5.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-5.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-6",
+          "label": "E-Sport 6 · Quiz",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-6.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-6.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-7",
+          "label": "E-Sport 7 · Freebet",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-7.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-7.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-8",
+          "label": "E-Sport 8 · E-Sport bonus",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-8.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-8.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-9",
+          "label": "E-Sport 9 · Cashback",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-9.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-9.webp"
+        },
+        {
+          "id": "zaz-popup-e-sport-10",
+          "label": "E-Sport 10 · Money bag",
+          "category": "E-Sport",
+          "png": "qmu/profiles/company-3/notifications/popup/e-sport-10.png",
+          "webp": "qmu/profiles/company-3/notifications/popup/e-sport-10.webp"
+        }
+      ]
     }
   ],
   "emailAssets": {
