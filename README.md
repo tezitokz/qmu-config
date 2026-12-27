@@ -24,6 +24,15 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 27, 2026 — Zazino SMS wrapper domains (v3.0.44)
+
+The Zazino profile adds 34 SMS wrapper domains in the order shown in BO.
+The list supplies choices without changing the selected domain or adding
+country restrictions. Configuration format 13 remains compatible.
+
+Update Kumo to 0.23.514 or later. Then choose **Settings → Config → Update config**
+to refresh the package.
+
 ## December 22, 2026 — Notification artwork (v3.0.43)
 
 Use Kumo 0.23.452 or later and reinstall via **Settings → Config → Update from GitHub**.
