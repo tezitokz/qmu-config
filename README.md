@@ -24,6 +24,13 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 27, 2026 — Zazino avatar (v3.0.47)
+
+The Zazino robot appears closer against a blue twilight sky. Its shoulders now extend to the bottom edge and the cloud antenna fits inside the circular portrait.
+
+Only the Zazino default image changed. This update keeps format 13 and all avatar IDs.
+Choose **Settings → Config → Update config** to refresh the artwork. Your profile photo and saved avatar choices stay in place.
+
 ## December 27, 2026 — PIN-UP avatar (v3.0.46)
 
 The default PIN-UP portrait now shows a vinyl cloud wearing sunglasses, a red hoodie and a green jacket.
