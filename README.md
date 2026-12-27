@@ -24,6 +24,15 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 27, 2026 — Project avatars (v3.0.45)
+
+The default PINCO avatar is a plush bunny with a target on its headphones.
+The illustrated Zazino robot now fits its cloud antenna inside the circular portrait.
+
+The package keeps format 13, the existing avatar IDs and all alternative portraits.
+Choose **Settings → Config → Update config** in Kumo to install the new artwork.
+Custom profile photos and personal avatar selections stay in place.
+
 ## December 27, 2026 — Zazino SMS wrapper domains (v3.0.44)
 
 The Zazino profile adds 34 SMS wrapper domains in the order shown in BO.
