@@ -24,6 +24,15 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## December 27, 2026 — PIN-UP avatar (v3.0.46)
+
+The default PIN-UP portrait now shows a vinyl cloud wearing sunglasses, a red hoodie and a green jacket.
+Only this image changed. PINCO and Zazino keep their current portraits.
+
+The package keeps format 13, the existing avatar IDs and all alternative portraits.
+Choose **Settings → Config → Update config** in Kumo to install the new artwork.
+Custom profile photos and personal avatar selections stay in place.
+
 ## December 27, 2026 — Project avatars (v3.0.45)
 
 The default PINCO avatar is a plush bunny with a target on its headphones.
