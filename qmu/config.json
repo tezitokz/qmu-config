@@ -8778,15 +8778,15 @@
       "links": [
         [
           "Email funnel",
-          "https://tableau.time2go.tech/#/views/emailfunnel/emailfunnel?license=COM,KZL"
+          "https://tableau.time2go.tech/#/views/emailfunnel/emailfunnel?license=COM"
         ],
         [
           "SMS funnel",
-          "https://tableau.time2go.tech/#/views/smsfunnel_17769677309770/smsfunnel?license=COM,KZ"
+          "https://tableau.time2go.tech/#/views/smsfunnel_17769677309770/smsfunnel?license=COM"
         ],
         [
           "Notification center · Bell",
-          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?license=COM,KZL"
+          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?license=COM"
         ],
         [
           "Notification center · Toast",
@@ -8794,19 +8794,19 @@
         ],
         [
           "Push funnel",
-          "https://tableau.time2go.tech/#/views/pushfunnelreport/Pushfunnel?license=COM,KZ,KZL"
+          "https://tableau.time2go.tech/#/views/pushfunnelreport/Pushfunnel?license=COM"
         ],
         [
           "Pop-up funnel",
-          "https://tableau.time2go.tech/#/views/notificationcenter/pop-upfunnel?license=COM,KZL"
+          "https://tableau.time2go.tech/#/views/notificationcenter/pop-upfunnel?license=COM"
         ],
         [
           "WhatsApp & Telegram",
-          "https://tableau.time2go.tech/#/views/messengerfunnel/messengersfunnel?license=COM,KZ"
+          "https://tableau.time2go.tech/#/views/messengerfunnel/messengersfunnel?license=COM"
         ],
         [
           "Trigger funnel",
-          "https://tableau.time2go.tech/#/views/triggerfunnel/triggerfunnel?license=COM,KZ,KZL"
+          "https://tableau.time2go.tech/#/views/triggerfunnel/triggerfunnel?license=COM"
         ],
         [
           "Global communication",

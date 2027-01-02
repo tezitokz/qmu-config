@@ -24,6 +24,13 @@ when this package is installed, replaced or reset.
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
 
+## January 2, 2027 — PIN-UP report filters (v3.0.49)
+
+All nine PIN-UP Tableau links now select only the COM license.
+Country selections, including Kazakhstan, stay separate. PINCO and
+Zazino keep their own report filters. Refresh the package through
+**Settings → Config → Update config**. Format 13 is unchanged.
+
 ## January 2, 2027 — Project documents (v3.0.48)
 
 Update Kumo first, then choose **Settings → Config → Update config**.
