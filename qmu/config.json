@@ -6740,6 +6740,132 @@
           "png": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Party_new_pop.png?alt=media",
           "webp": "https://storage.googleapis.com/download/storage/v1/b/pinco-win/o/Party_new_pop.webp?alt=media"
         }
+      ],
+      "defaultDocuments": [
+        {
+          "title": "Platforms",
+          "links": [
+            [
+              "Jira CRM Dashboard",
+              "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=10181"
+            ],
+            [
+              "BO 2.0",
+              "https://bo.pincowin.tech"
+            ],
+            [
+              "MT · Segments New",
+              "https://panel-mt-wl-prod.pincowin.tech/logbook/segmentsNew?license=com"
+            ],
+            [
+              "Stripo",
+              "https://my.stripo.email/account/"
+            ],
+            [
+              "Sendgrid",
+              "https://login.sendgrid.com/login/identifier"
+            ],
+            [
+              "Miro",
+              "https://miro.com/app/dashboard"
+            ]
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            [
+              "DeepL translator",
+              "https://www.deepl.com/en/translator"
+            ],
+            [
+              "Text case converter",
+              "https://ru.texthandler.com/text-tools/letter-case-converter/#google_vignette"
+            ],
+            [
+              "Diffchecker",
+              "https://www.diffchecker.com/"
+            ],
+            [
+              "Time zones",
+              "https://time.is/compare#google_vignette"
+            ],
+            [
+              "Emoji guide",
+              "https://emojiguide.org/ru/"
+            ],
+            [
+              "Email timer",
+              "https://www.sendtric.com/"
+            ],
+            [
+              "Email content formatter",
+              "https://emailcontentformatter.netlify.app/"
+            ]
+          ]
+        },
+        {
+          "title": "Documentation",
+          "links": [
+            [
+              "Email domains",
+              "https://docs.google.com/spreadsheets/d/1FB2Dv7_xpprk0aP4qULGCI_26i2LtRObBDEJCnhahug/edit?gid=1339809352#gid=1339809352"
+            ],
+            [
+              "Weekly base coverage",
+              "https://docs.google.com/spreadsheets/d/1RIf59r5BxPe3rvc1boqoZ0lYpuL-3iYgAVdE1LWjOUM/edit?gid=2022081284#gid=2022081284"
+            ],
+            [
+              "SMS Policy",
+              "https://docs.google.com/spreadsheets/d/1DNwb32Y-_iUMdsd1YSqwtxCSKUgsSdPRGKJzhWhn63Y/edit?gid=1848747598#gid=1848747598"
+            ],
+            [
+              "Email Policy",
+              "https://docs.google.com/presentation/d/1CVi4qcFqmoA44gf3w7RmPyYjn5ivI5BgntJIRPwR_ys/edit?slide=id.g308021fc98d_0_0#slide=id.g308021fc98d_0_0"
+            ]
+          ]
+        },
+        {
+          "title": "Reports",
+          "links": [
+            [
+              "Email funnel",
+              "https://tableau.time2go.tech/#/views/emailfunnel/emailfunnel?license=WL"
+            ],
+            [
+              "SMS funnel",
+              "https://tableau.time2go.tech/#/views/smsfunnel_17769677309770/smsfunnel?license=WL"
+            ],
+            [
+              "Notification center · Bell",
+              "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?license=WL"
+            ],
+            [
+              "Notification center · Toast",
+              "https://tableau.time2go.tech/#/views/notificationcenter/notificationcentertoast?license=WL"
+            ],
+            [
+              "Push funnel",
+              "https://tableau.time2go.tech/#/views/pushfunnelreport/Pushfunnel?license=WL"
+            ],
+            [
+              "Pop-up funnel",
+              "https://tableau.time2go.tech/#/views/notificationcenter/pop-upfunnel?license=WL"
+            ],
+            [
+              "WhatsApp & Telegram",
+              "https://tableau.time2go.tech/#/views/messengerfunnel/messengersfunnel?license=WL"
+            ],
+            [
+              "Trigger funnel",
+              "https://tableau.time2go.tech/#/views/triggerfunnel/triggerfunnel?license=WL"
+            ],
+            [
+              "Global communication",
+              "https://tableau.time2go.tech/#/views/globalcommunication/globalcommunication?license=WL"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -7931,6 +8057,116 @@
           "png": "qmu/profiles/company-3/notifications/popup/e-sport-10.png",
           "webp": "qmu/profiles/company-3/notifications/popup/e-sport-10.webp"
         }
+      ],
+      "defaultDocuments": [
+        {
+          "title": "Platforms",
+          "links": [
+            [
+              "Jira CRM Dashboard",
+              "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=10902"
+            ],
+            [
+              "BO 2.0",
+              "https://bo.base-zazino.com"
+            ],
+            [
+              "Stripo",
+              "https://my.stripo.email/account/"
+            ],
+            [
+              "Sendgrid",
+              "https://login.sendgrid.com/login/identifier"
+            ],
+            [
+              "Miro",
+              "https://miro.com/app/dashboard"
+            ]
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            [
+              "DeepL translator",
+              "https://www.deepl.com/en/translator"
+            ],
+            [
+              "Text case converter",
+              "https://ru.texthandler.com/text-tools/letter-case-converter/#google_vignette"
+            ],
+            [
+              "Diffchecker",
+              "https://www.diffchecker.com/"
+            ],
+            [
+              "Time zones",
+              "https://time.is/compare#google_vignette"
+            ],
+            [
+              "Emoji guide",
+              "https://emojiguide.org/ru/"
+            ],
+            [
+              "Email timer",
+              "https://www.sendtric.com/"
+            ],
+            [
+              "Email content formatter",
+              "https://emailcontentformatter.netlify.app/"
+            ]
+          ]
+        },
+        {
+          "title": "Documentation",
+          "links": [
+            [
+              "Weekly base coverage",
+              "https://docs.google.com/spreadsheets/d/1RIf59r5BxPe3rvc1boqoZ0lYpuL-3iYgAVdE1LWjOUM/edit?gid=1654938533#gid=1654938533"
+            ]
+          ]
+        },
+        {
+          "title": "Reports",
+          "links": [
+            [
+              "Email funnel",
+              "https://tableau.time2go.tech/#/views/emailfunnel/emailfunnel?license=ZAZ"
+            ],
+            [
+              "SMS funnel",
+              "https://tableau.time2go.tech/#/views/smsfunnel_17769677309770/smsfunnel?license=ZAZ"
+            ],
+            [
+              "Notification center · Bell",
+              "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?license=ZAZ"
+            ],
+            [
+              "Notification center · Toast",
+              "https://tableau.time2go.tech/#/views/notificationcenter/notificationcentertoast?license=ZAZ"
+            ],
+            [
+              "Push funnel",
+              "https://tableau.time2go.tech/#/views/pushfunnelreport/Pushfunnel?license=ZAZ"
+            ],
+            [
+              "Pop-up funnel",
+              "https://tableau.time2go.tech/#/views/notificationcenter/pop-upfunnel?license=ZAZ"
+            ],
+            [
+              "WhatsApp & Telegram",
+              "https://tableau.time2go.tech/#/views/messengerfunnel/messengersfunnel?license=ZAZ"
+            ],
+            [
+              "Trigger funnel",
+              "https://tableau.time2go.tech/#/views/triggerfunnel/triggerfunnel?license=ZAZ"
+            ],
+            [
+              "Global communication",
+              "https://tableau.time2go.tech/#/views/globalcommunication/globalcommunication?license=ZAZ"
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -8431,18 +8667,14 @@
       "links": [
         [
           "Jira CRM Dashboard",
-          "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=16712"
-        ],
-        [
-          "Jira Marketing Plan",
-          "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=16803"
+          "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=10115"
         ],
         [
           "BO 2.0",
           "https://bo.tech-pu.com"
         ],
         [
-          "Old admin segments",
+          "MT · Segments New",
           "https://spacer-way.com/logbook/segmentsNew/?license=com"
         ],
         [
@@ -8505,7 +8737,7 @@
         ],
         [
           "Email domains",
-          "https://docs.google.com/spreadsheets/d/1FB2Dv7_xpprk0aP4qULGCI_26i2LtRObBDEJCnhahug/edit?gid=1862323202#gid=1862323202"
+          "https://docs.google.com/spreadsheets/d/1FB2Dv7_xpprk0aP4qULGCI_26i2LtRObBDEJCnhahug/edit?gid=260847002#gid=260847002"
         ],
         [
           "Domain reputation",
@@ -8513,7 +8745,7 @@
         ],
         [
           "Weekly base coverage",
-          "https://docs.google.com/spreadsheets/d/1RIf59r5BxPe3rvc1boqoZ0lYpuL-3iYgAVdE1LWjOUM/edit?gid=1106208377#gid=1106208377&fvid=2085375064"
+          "https://docs.google.com/spreadsheets/d/1RIf59r5BxPe3rvc1boqoZ0lYpuL-3iYgAVdE1LWjOUM/edit?gid=1106208377#gid=1106208377"
         ],
         [
           "Triggers",
@@ -8546,35 +8778,39 @@
       "links": [
         [
           "Email funnel",
-          "https://tableau.time2go.tech/#/views/marketingcommunication_17079475472570/Emailfunnel_1/f041435b-ee2c-4ada-b9db-9caab843fe85/EmailDailyCheck?:iid=1"
+          "https://tableau.time2go.tech/#/views/emailfunnel/emailfunnel?license=COM,KZL"
         ],
         [
           "SMS funnel",
-          "https://tableau.time2go.tech/#/views/marketingcommunication_17079475472570/Smsfunnel/3ffcf96a-7abf-4e16-b006-a93fb3c5d74d/EmailDailyCheck?:iid=1"
+          "https://tableau.time2go.tech/#/views/smsfunnel_17769677309770/smsfunnel?license=COM,KZ"
         ],
         [
-          "Notification center",
-          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?:iid=1"
+          "Notification center · Bell",
+          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?license=COM,KZL"
+        ],
+        [
+          "Notification center · Toast",
+          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcentertoast?license=COM"
         ],
         [
           "Push funnel",
-          "https://tableau.time2go.tech/#/views/pushfunnelreport/Push?:iid=1"
+          "https://tableau.time2go.tech/#/views/pushfunnelreport/Pushfunnel?license=COM,KZ,KZL"
         ],
         [
-          "Pop-Up report",
-          "https://tableau.time2go.tech/#/views/Pop-upreport/pop-upreport?:iid=2"
+          "Pop-up funnel",
+          "https://tableau.time2go.tech/#/views/notificationcenter/pop-upfunnel?license=COM,KZL"
         ],
         [
-          "WhatsApp funnel",
-          "https://tableau.time2go.tech/#/views/messengerfunnel/Whatsappfunnel?:iid=3"
+          "WhatsApp & Telegram",
+          "https://tableau.time2go.tech/#/views/messengerfunnel/messengersfunnel?license=COM,KZ"
         ],
         [
           "Trigger funnel",
-          "https://tableau.time2go.tech/#/views/triggerfunnel/Triggerfunnel?:iid=1"
+          "https://tableau.time2go.tech/#/views/triggerfunnel/triggerfunnel?license=COM,KZ,KZL"
         ],
         [
           "Global communication",
-          "https://tableau.time2go.tech/#/views/globalcommunication/globalcommunication?:iid=1"
+          "https://tableau.time2go.tech/#/views/globalcommunication/globalcommunication?license=COM"
         ]
       ]
     }
@@ -9139,5 +9375,163 @@
     "timer_card": "qmu/core-layouts/timer_card.html",
     "two_cards": "qmu/core-layouts/two_cards.html",
     "digest": "qmu/core-layouts/digest.html"
-  }
+  },
+  "previousDefaultDocuments": [
+    {
+      "title": "Platforms",
+      "links": [
+        [
+          "Jira CRM Dashboard",
+          "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=16712"
+        ],
+        [
+          "Jira Marketing Plan",
+          "https://jira-dev.time2go.tech/secure/Dashboard.jspa?selectPageId=16803"
+        ],
+        [
+          "BO 2.0",
+          "https://bo.tech-pu.com"
+        ],
+        [
+          "Old admin segments",
+          "https://spacer-way.com/logbook/segmentsNew/?license=com",
+          "MT · Segments New"
+        ],
+        [
+          "Stripo",
+          "https://my.stripo.email/account/"
+        ],
+        [
+          "Sendgrid",
+          "https://login.sendgrid.com/login/identifier"
+        ],
+        [
+          "Miro",
+          "https://miro.com/app/dashboard"
+        ]
+      ]
+    },
+    {
+      "title": "Tools",
+      "links": [
+        [
+          "DeepL translator",
+          "https://www.deepl.com/en/translator"
+        ],
+        [
+          "Text case converter",
+          "https://ru.texthandler.com/text-tools/letter-case-converter/#google_vignette"
+        ],
+        [
+          "Diffchecker",
+          "https://www.diffchecker.com/"
+        ],
+        [
+          "Time zones",
+          "https://time.is/compare#google_vignette"
+        ],
+        [
+          "Emoji guide",
+          "https://emojiguide.org/ru/"
+        ],
+        [
+          "Email timer",
+          "https://www.sendtric.com/"
+        ],
+        [
+          "Email content formatter",
+          "https://emailcontentformatter.netlify.app/"
+        ]
+      ]
+    },
+    {
+      "title": "Documentation",
+      "links": [
+        [
+          "CRM onboarding",
+          "https://wiki.time2go.tech/display/MAR/Onboarding+CRM+Manager"
+        ],
+        [
+          "Redirect list",
+          "https://docs.google.com/spreadsheets/d/11nhnFhhaqNseh7taiYvx3qMaA0CxqfmUk9m1R-xfMyU/edit?gid=1219342198#gid=1219342198"
+        ],
+        [
+          "Email domains",
+          "https://docs.google.com/spreadsheets/d/1FB2Dv7_xpprk0aP4qULGCI_26i2LtRObBDEJCnhahug/edit?gid=1862323202#gid=1862323202"
+        ],
+        [
+          "Domain reputation",
+          "https://docs.google.com/spreadsheets/d/1VjWmOVuFfms9_EV_jj2jcyG74n93X4RbCa-dZk0eghU/edit?gid=89148775#gid=89148775"
+        ],
+        [
+          "Weekly base coverage",
+          "https://docs.google.com/spreadsheets/d/1RIf59r5BxPe3rvc1boqoZ0lYpuL-3iYgAVdE1LWjOUM/edit?gid=1106208377#gid=1106208377&fvid=2085375064"
+        ],
+        [
+          "Triggers",
+          "https://wiki.time2go.tech/display/MAR/Triggers"
+        ],
+        [
+          "Trigger Chains 2.0 manual",
+          "https://wiki.time2go.tech/display/MDM/Trigger+Chains+2.0+Manual"
+        ],
+        [
+          "CRM estimates",
+          "https://docs.google.com/spreadsheets/d/10efPjULEo2nUqd84Le21ZZ_obAq10EkEWciSRdRx5oU/edit?pli=1&gid=33308057#gid=33308057"
+        ],
+        [
+          "Slots icons and links",
+          "https://docs.google.com/spreadsheets/d/1cQiyjt9qEz9fBF4CPVV4jKhIeKJrZwra6subNJQarXs/edit?gid=0#gid=0"
+        ],
+        [
+          "SMS Policy",
+          "https://docs.google.com/spreadsheets/d/1DNwb32Y-_iUMdsd1YSqwtxCSKUgsSdPRGKJzhWhn63Y/edit?gid=1848747598#gid=1848747598"
+        ],
+        [
+          "Email Policy",
+          "https://docs.google.com/presentation/d/1CVi4qcFqmoA44gf3w7RmPyYjn5ivI5BgntJIRPwR_ys/edit?slide=id.g308021fc98d_0_0#slide=id.g308021fc98d_0_0"
+        ]
+      ]
+    },
+    {
+      "title": "Reports",
+      "links": [
+        [
+          "Email funnel",
+          "https://tableau.time2go.tech/#/views/marketingcommunication_17079475472570/Emailfunnel_1/f041435b-ee2c-4ada-b9db-9caab843fe85/EmailDailyCheck?:iid=1"
+        ],
+        [
+          "SMS funnel",
+          "https://tableau.time2go.tech/#/views/marketingcommunication_17079475472570/Smsfunnel/3ffcf96a-7abf-4e16-b006-a93fb3c5d74d/EmailDailyCheck?:iid=1"
+        ],
+        [
+          "Notification center",
+          "https://tableau.time2go.tech/#/views/notificationcenter/notificationcenterbell?:iid=1",
+          "Notification center · Bell"
+        ],
+        [
+          "Push funnel",
+          "https://tableau.time2go.tech/#/views/pushfunnelreport/Push?:iid=1"
+        ],
+        [
+          "Pop-Up report",
+          "https://tableau.time2go.tech/#/views/Pop-upreport/pop-upreport?:iid=2",
+          "Pop-up funnel"
+        ],
+        [
+          "WhatsApp funnel",
+          "https://tableau.time2go.tech/#/views/messengerfunnel/Whatsappfunnel?:iid=3",
+          "WhatsApp & Telegram"
+        ],
+        [
+          "Trigger funnel",
+          "https://tableau.time2go.tech/#/views/triggerfunnel/Triggerfunnel?:iid=1"
+        ],
+        [
+          "Global communication",
+          "https://tableau.time2go.tech/#/views/globalcommunication/globalcommunication?:iid=1"
+        ]
+      ]
+    }
+  ]
 }

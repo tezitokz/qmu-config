@@ -7,9 +7,9 @@ executable code and no private user drafts or personal settings.
 
 ## Install
 
-1. Download [`qmu-company-config.zip`](https://github.com/tezitokz/qmu-config/releases/latest/download/qmu-company-config.zip).
-2. Open Kumo Settings.
-3. Choose **Install config** and select the downloaded ZIP.
+Open **Settings → Config → Update config**. For a manual installation,
+download [`qmu-company-config.zip`](https://github.com/tezitokz/qmu-config/releases/latest/download/qmu-company-config.zip)
+and choose **Install from ZIP**.
 
 The current package version is **13**. Kumo keeps drafts and personal settings
 when this package is installed, replaced or reset.
@@ -23,6 +23,20 @@ when this package is installed, replaced or reset.
 - `qmu/core-layouts/` — company Email reference layouts;
 - `qmu/catalogs/` — slot image catalog;
 - `qmu-company-config.zip` — ready-to-install package.
+
+## January 2, 2027 — Project documents (v3.0.48)
+
+Update Kumo first, then choose **Settings → Config → Update config**.
+Each project now opens its own Jira dashboard, BO, reference sheets and
+filtered Tableau reports. PIN-UP and PINCO have separate segment pages.
+Zazino has no legacy segment link. Bell, Toast and Pop-up open directly,
+and WhatsApp and Telegram share a single report.
+
+The package keeps format 13. PIN-UP uses the top-level defaults. PINCO and
+Zazino supply their own lists. The previous shared list is migration data
+for updating saved cards in PIN-UP. Home pins follow the active project.
+The installer and Workspace checks cover upgrades, reinstalling the ZIP
+and switching between the three catalogs.
 
 ## December 27, 2026 — Zazino avatar (v3.0.47)
 
